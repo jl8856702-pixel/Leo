@@ -1,2 +1,304 @@
-# Leo
-Página web de mensajes motivadores para Dhana
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Dhana 🤍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #fff0e6 50%, #f0e6ff 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-attachment: fixed;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 50px 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(200, 100, 150, 0.15);
+            text-align: center;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .emoji-decorative {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        h1 {
+            color: #d4698f;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .subtitle {
+            color: #8b7b9e;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        .message-box {
+            background: linear-gradient(135deg, #fff5fa 0%, #fffaf0 100%);
+            border-left: 5px solid #d4698f;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(212, 105, 143, 0.1);
+        }
+
+        .message-text {
+            color: #6b5b7f;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        .button-wrapper {
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #d4698f 0%, #c94f7d 100%);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 1.05rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(212, 105, 143, 0.3);
+            text-transform: uppercase;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(212, 105, 143, 0.4);
+        }
+
+        button:active {
+            transform: translateY(-1px);
+        }
+
+        .footer {
+            color: #b8a3c9;
+            font-size: 0.95rem;
+            margin-top: 30px;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        .heart-animation {
+            display: inline-block;
+            animation: heartbeat 0.6s ease-in-out;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.2);
+            }
+            50% {
+                transform: scale(1.35);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+                border-radius: 25px;
+            }
+
+            h1 {
+                font-size: 2.3rem;
+                margin-bottom: 15px;
+            }
+
+            .emoji-decorative {
+                font-size: 3rem;
+                margin-bottom: 15px;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+
+            .message-box {
+                padding: 25px;
+                min-height: 100px;
+                margin-bottom: 30px;
+            }
+
+            .message-text {
+                font-size: 1.15rem;
+            }
+
+            button {
+                padding: 16px 35px;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+                border-radius: 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+                margin-bottom: 12px;
+            }
+
+            .emoji-decorative {
+                font-size: 2.5rem;
+                margin-bottom: 12px;
+            }
+
+            .subtitle {
+                font-size: 0.95rem;
+                margin-bottom: 25px;
+                line-height: 1.6;
+            }
+
+            .message-box {
+                padding: 20px;
+                min-height: 90px;
+                margin-bottom: 25px;
+            }
+
+            .message-text {
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+
+            button {
+                padding: 14px 30px;
+                font-size: 0.95rem;
+            }
+
+            .footer {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji-decorative">
+            <span class="heart-animation">🤍</span>
+        </div>
+
+        <h1>Para Dhana 🤍</h1>
+
+        <p class="subtitle">
+            Quiero recordarte que siempre cuento contigo y que estaré aquí para apoyarte en cada momento. 
+            <strong>Incondicionalmente.</strong>
+        </p>
+
+        <div class="message-box">
+            <p class="message-text" id="messageText">
+                Eres más fuerte de lo que crees, y si no tienes fuerzas hoy, te presto las mías.
+            </p>
+        </div>
+
+        <div class="button-wrapper">
+            <button onclick="changeMessage()">
+                ✨ Siguiente Mensaje ✨
+            </button>
+        </div>
+
+        <p class="footer">
+            Cada vez que lo necesites, presiona el botón y recibirás un recordatorio de lo especial que eres. 💌
+        </p>
+    </div>
+
+    <script>
+        const messages = [
+            'Eres más fuerte de lo que crees, y si no tienes fuerzas hoy, te presto las mías.',
+            'Un recordatorio diario: eres increíble, hermosa y capaz de lograr lo que te propongas.',
+            'Si la vida te da la espalda... ¡tócale el trasero y corre!',
+            'No estás sola, recuerda que yo siempre estoy aquí para escucharte, aunque sea a las 3 de la mañana.',
+            'Tranquila, hasta los teléfonos se traban y necesitan reiniciarse; tú también date un respiro.',
+            'Tienes una risa muy bonita, así que prohíbo prohibidísimo que estés triste.'
+        ];
+
+        let currentMessageIndex = 0;
+
+        function changeMessage() {
+            const messageElement = document.getElementById('messageText');
+            
+            // Animación de salida
+            messageElement.style.opacity = '0';
+            messageElement.style.transform = 'translateY(10px)';
+            
+            setTimeout(() => {
+                currentMessageIndex = (currentMessageIndex + 1) % messages.length;
+                messageElement.textContent = messages[currentMessageIndex];
+                
+                // Animación de entrada
+                messageElement.style.opacity = '1';
+                messageElement.style.transform = 'translateY(0)';
+            }, 300);
+        }
+
+        // Agregar transición suave al texto
+        document.getElementById('messageText').style.transition = 'all 0.3s ease';
+
+        // Mensaje inicial aleatorio al cargar
+        window.addEventListener('load', () => {
+            currentMessageIndex = Math.floor(Math.random() * messages.length);
+            document.getElementById('messageText').textContent = messages[currentMessageIndex];
+        });
+    </script>
+</body>
+</html>
